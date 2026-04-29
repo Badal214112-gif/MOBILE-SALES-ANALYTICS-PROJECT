@@ -70,5 +70,9 @@ Customer satisfaction is high (70%+ rated Good).
 - <a href="https://github.com/Badal214112-gif/MOBILE-SALES-DATA-ANALYTICS-VISUALIZATION-PROJECT/blob/main/Mobile%20Sales%20Data.xlsx](https://github.com/Badal214112-gif/MOBILE-SALES-DATA-ANALYTICS-VISUALIZATION-PROJECT/blob/main/First%20project%20power%20BI.pbix">Project</a>
 
 
+<img width="1130" height="634" alt="Screenshot 2026-04-29 121836" src="https://github.com/user-attachments/assets/9eae4875-409c-473c-8e8f-0d95bbabbae1" />
+<img width="1127" height="632" alt="Screenshot 2026-04-29 121855" src="https://github.com/user-attachments/assets/5b0d2eaa-e443-44f8-9ab8-78ff080696c6" />
+<img width="1134" height="673" alt="Screenshot 2026-04-29 121915" src="https://github.com/user-attachments/assets/ed40ff90-61d9-448b-a79a-c10cbb3ed9d8" />
+
 
 
