@@ -1,68 +1,134 @@
-# MOBILE-SALES-DATA-ANALYTICS-VISUALIZATION-PROJECT
+# Mobile Sales Analytics Project
+
+---
+
 ## Project Overview
 
-This project is an interactive Mobile Sales Dashboard created in Power BI.
-It provides insights into sales performance, customer ratings, transactions, and payment methods across different time periods, cities, and brands.
+This project focuses on analyzing mobile sales data to understand revenue trends, product performance, and regional sales distribution. The objective is to derive actionable business insights that can help improve sales strategy and decision-making.
 
-The dashboard is divided into 3 main slides for better visualization and reporting.
+The project follows an end-to-end analytics workflow including data cleaning, exploratory analysis, SQL-based insights, and interactive dashboard creation using Power BI.
 
-# Dataset
+---
 
-File Name: Mobile Sales Data.xlsx
+## Dataset Description
 
-Data Includes:
+The dataset contains mobile sales transaction data, including:
 
-Mobile Models & Brands
+* Order ID
+* Order Date
+* Product / Mobile Model
+* Quantity Sold
+* Revenue / Sales Amount
+* City / Location
+* Customer Details
 
-Sales Revenue & Quantity
+The dataset is used to analyze sales performance across time, products, and regions.
 
-Transactions & Payment Methods
+---
 
-Customer Ratings
+## Tools & Technologies Used
 
-City-wise Distribution
+* **Python (Pandas)** → Data Cleaning & Preprocessing
+* **SQL** → Data Analysis
+* **Power BI** → Dashboard & Data Visualization
+* **GitHub** → Project Documentation
 
-Year, Quarter, Month, and Day-level breakdown
+---
 
-# Dashboard Preview
+## Project Workflow
 
-Sales Overview (Year, Quarter, Month)
+### 1. Data Cleaning (Python – Pandas)
 
-Sales Analysis by City, Brand & Payment
+* Removed missing and inconsistent values
+* Standardized column formats
+* Converted date and numeric fields
+* Prepared clean dataset for analysis
 
-Month-to-Date (MTD) Sales Performance
+---
 
-# Features
+### 2. Exploratory Data Analysis (EDA)
 
-Total Sales, Quantity, Transactions & Average Price tracking
+* Analyzed sales trends over time
+* Identified top-selling mobile models
+* Studied revenue distribution
+* Explored regional (city-wise) sales patterns
 
-Yearly, Quarterly, Monthly, and Daily Sales comparison
+---
 
-City-wise and Brand-wise sales insights
+### 3. SQL Analysis
 
-Customer ratings breakdown (Good, Average, Poor)
+#### Basic Analysis
 
-Payment method contribution (UPI, Debit Card, Credit Card, Cash)
+* Total revenue generated
+* Total quantity sold
+* Number of transactions
 
-Interactive filters (Mobile Model, Payment Method, Brand, Time Period)
+#### Intermediate Analysis
 
-# Tools Used
+* Revenue by product
+* City-wise sales performance
+* Monthly sales trends
 
-Microsoft Excel → Data cleaning, modeling & dashboard creation
+#### Advanced Analysis
 
-Excel Pivot Tables & Charts → Data summarization
+* Top-performing products by revenue
+* Sales trend analysis over time
+* High-revenue regions identification
+* Comparative analysis across categories
 
-Slicers & Filters → Interactivity in reports
+---
 
-# Insights
+## Power BI Dashboard
 
-Sales crossed 769M with 19K units sold.
+An interactive dashboard was built to visualize key business metrics:
 
-Top performing brands: Apple & Samsung.
+* Total Revenue & Sales Trends
+* Product-wise Performance
+* City-wise Sales Distribution
+* Time-based Analysis (monthly trends)
 
-Majority of transactions are via UPI & Debit Cards.
+The dashboard enables users to quickly understand performance and make data-driven decisions.
 
-Customer satisfaction is high (70%+ rated Good).
+---
+
+## Key Insights
+
+* Certain mobile models contribute significantly to overall revenue
+* Sales vary across different cities and regions
+* Seasonal trends are visible in monthly sales data
+* A small number of products drive the majority of revenue
+
+---
+
+## Business Recommendations
+
+* Focus marketing on top-performing products
+* Improve sales strategies in underperforming regions
+* Optimize inventory based on demand trends
+* Leverage seasonal trends for promotional campaigns
+
+---
+
+## Future Scope
+
+* Add customer segmentation analysis
+* Integrate real-time sales data
+* Enhance dashboard with advanced filters and drill-down features
+* Implement predictive sales forecasting
+
+---
+
+## Conclusion
+
+This project demonstrates how sales data can be transformed into meaningful insights using Python, SQL, and Power BI. It highlights the role of a Business Analyst in converting raw data into actionable strategies for business growth.
+
+---
+
+## Author
+
+Badal
+Aspiring Business Analyst
+
 
 # Download the dataset
 - <a href="https://github.com/Badal214112-gif/MOBILE-SALES-DATA-ANALYTICS-VISUALIZATION-PROJECT/blob/main/Mobile%20Sales%20Data.xlsx">Data File</a>
