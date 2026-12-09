@@ -62,7 +62,7 @@ print("New columns created successfully!")
 print("\nConnecting to MySQL using SQLAlchemy...")
 
 USER = "root"
-PASSWORD = "214112Badal"     # change this
+PASSWORD = "YOUR PASSWORD"     # change this
 HOST = "localhost"
 DB = "mobile_sales_db"
 
